@@ -1,0 +1,57 @@
+{
+  "id": "01-prism-cinema-dark",
+  "label": "超人 · 棱镜升空（电影暗）",
+  "mode": "dark",
+  "seeds": {
+    "background": "#0B1630",
+    "foreground": "#EEF4FF",
+    "primary": "#D91E36",
+    "primaryForeground": "#FFFFFF",
+    "codeForeground": "#FFD166",
+    "sidebar": "#071024",
+    "card": "#112244D8",
+    "homeGlow": "#2E7BFF44",
+    "border": "#5FB3FF29",
+    "cardBorder": "#FF4D6A38",
+    "link": "#66BCFF",
+    "success": "#4AD89C",
+    "warning": "#FFD166",
+    "error": "#FF6B7F",
+    "sidebarStrong": "#060D1E",
+    "cardStrong": "#101F3F",
+    "borderStrong": "#5FB3FF45",
+    "cardBorderStrong": "#FF4D6A55"
+  },
+  "syntax": {
+    "comment": "#7D9BC7",
+    "punctuation": "#9BB6DE",
+    "property": "#7BD0FF",
+    "deleted": "#FF6B7F",
+    "inserted": "#4AD89C",
+    "tag": "#FF6B7F",
+    "constant": "#FFD166",
+    "number": "#FFB85C",
+    "string": "#FFE08A",
+    "attrName": "#66BCFF",
+    "builtin": "#7BD0FF",
+    "operator": "#FF8B9B",
+    "variable": "#EEF4FF",
+    "attrValue": "#FFE08A",
+    "keyword": "#5EB6FF",
+    "function": "#FF7A8C",
+    "className": "#FFD166",
+    "regex": "#73E6B8"
+  },
+  "wallpapers": {
+    "home": {
+      "src": "assets/prism-cinema-dark-home.svg",
+      "rendering": "auto",
+      "opacity": 0.98
+    },
+    "chat": {
+      "src": "assets/prism-cinema-dark-chat.svg",
+      "rendering": "auto",
+      "opacity": 0.68
+    }
+  }
+}

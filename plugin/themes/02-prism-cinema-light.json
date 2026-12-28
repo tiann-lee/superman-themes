@@ -1,0 +1,57 @@
+{
+  "id": "02-prism-cinema-light",
+  "label": "超人 · 晴空炫彩（电影亮）",
+  "mode": "light",
+  "seeds": {
+    "background": "#F4F7FC",
+    "foreground": "#0F1F3D",
+    "primary": "#0B5ED7",
+    "primaryForeground": "#FFFFFF",
+    "codeForeground": "#0A4A9E",
+    "sidebar": "#E9F0FA",
+    "card": "#FFFFFFE8",
+    "homeGlow": "#FF4B5C2E",
+    "border": "#0B5ED724",
+    "cardBorder": "#C81E372E",
+    "link": "#C21E36",
+    "success": "#0E7A53",
+    "warning": "#A85E00",
+    "error": "#C21E36",
+    "sidebarStrong": "#E1EBF8",
+    "cardStrong": "#FFFFFF",
+    "borderStrong": "#0B5ED73E",
+    "cardBorderStrong": "#C81E3748"
+  },
+  "syntax": {
+    "comment": "#566D8F",
+    "punctuation": "#4B6282",
+    "property": "#0A4FBD",
+    "deleted": "#C21E36",
+    "inserted": "#0E7A53",
+    "tag": "#C21E36",
+    "constant": "#A85E00",
+    "number": "#B54708",
+    "string": "#9A5B00",
+    "attrName": "#0B5ED7",
+    "builtin": "#0B5ED7",
+    "operator": "#B4233C",
+    "variable": "#0F1F3D",
+    "attrValue": "#9A5B00",
+    "keyword": "#0A4FBD",
+    "function": "#C21E36",
+    "className": "#7C3A00",
+    "regex": "#0E7A53"
+  },
+  "wallpapers": {
+    "home": {
+      "src": "assets/prism-cinema-light-home.svg",
+      "rendering": "auto",
+      "opacity": 0.98
+    },
+    "chat": {
+      "src": "assets/prism-cinema-light-chat.svg",
+      "rendering": "auto",
+      "opacity": 0.85
+    }
+  }
+}

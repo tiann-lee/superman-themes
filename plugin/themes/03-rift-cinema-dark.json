@@ -1,0 +1,57 @@
+{
+  "id": "03-rift-cinema-dark",
+  "label": "超人 · 钢铁裂隙（电影暗）",
+  "mode": "dark",
+  "seeds": {
+    "background": "#0B0C0E",
+    "foreground": "#E6E8EC",
+    "primary": "#C8102E",
+    "primaryForeground": "#FFFFFF",
+    "codeForeground": "#B8C7D6",
+    "sidebar": "#07080A",
+    "card": "#14161AE0",
+    "homeGlow": "#C8102E38",
+    "border": "#FFFFFF17",
+    "cardBorder": "#C8102E3D",
+    "link": "#F0525E",
+    "success": "#5EC29A",
+    "warning": "#D4A259",
+    "error": "#F25A68",
+    "sidebarStrong": "#050608",
+    "cardStrong": "#14161A",
+    "borderStrong": "#FFFFFF2B",
+    "cardBorderStrong": "#C8102E61"
+  },
+  "syntax": {
+    "comment": "#7D8590",
+    "punctuation": "#9AA2AE",
+    "property": "#B8C7D6",
+    "deleted": "#F25A68",
+    "inserted": "#5EC29A",
+    "tag": "#F0525E",
+    "constant": "#D4A259",
+    "number": "#E0B36B",
+    "string": "#C7D2DC",
+    "attrName": "#A7B9CC",
+    "builtin": "#B8C7D6",
+    "operator": "#F0525E",
+    "variable": "#E6E8EC",
+    "attrValue": "#C7D2DC",
+    "keyword": "#F0525E",
+    "function": "#D8E0E8",
+    "className": "#B8C7D6",
+    "regex": "#D4A259"
+  },
+  "wallpapers": {
+    "home": {
+      "src": "assets/rift-cinema-dark-home.svg",
+      "rendering": "auto",
+      "opacity": 0.98
+    },
+    "chat": {
+      "src": "assets/rift-cinema-dark-chat.svg",
+      "rendering": "auto",
+      "opacity": 0.78
+    }
+  }
+}

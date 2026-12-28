@@ -1,0 +1,11 @@
+# macOS
+.DS_Store
+._*
+
+# Local high-res layered source files (kept locally only)
+图1/
+图2/
+
+# Python cache
+__pycache__/
+*.pyc
