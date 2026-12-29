@@ -2,7 +2,13 @@
 
 精简打磨后的 **Antigravity 深色超人电影感主题插件**，包含 **Home + Chat** 双端原生 60fps 动态 SVG 壁纸（均 `<= 512 KiB`）。
 
-![首页预览](./previews/homes-preview.png)
+### Home 首页预览
+
+![首页预览](./previews/home-preview.png)
+
+### Chat 对话页预览
+
+![对话页预览](./previews/chat-preview.png)
 
 ## 主题信息
 
@@ -31,7 +37,8 @@ superman-themes/
 │       ├── prism-cinema-dark-home.svg
 │       └── prism-cinema-dark-chat.svg
 ├── previews/
-│   └── homes-preview.png         # Chrome 安全图像模式真实渲染预览
+│   ├── home-preview.png          # Chrome 安全图像模式 Home 预览
+│   └── chat-preview.png          # Chrome 安全图像模式 Chat 预览
 ├── scripts/
 │   └── build_from_user_layers.py # 基于本地 图1/ 分层素材的构建脚本
 └── README.md
